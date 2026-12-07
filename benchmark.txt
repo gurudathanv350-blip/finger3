@@ -1,0 +1,4 @@
+Full: top-ranked 10/10; correct review flags 10; incorrect review flags 0
+Partial: top-ranked 10/10; correct review flags 10; incorrect review flags 0
+Damaged: top-ranked 10/10; correct review flags 10; incorrect review flags 0
+Archive variant #15: top-ranked 4/10; correct review flags 1; incorrect review flags 0
